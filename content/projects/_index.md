@@ -4,10 +4,8 @@ date: 2024-05-19
 type: landing
 
 design:
-  # Section spacing
   spacing: '5rem'
 
-# Page sections
 sections:
   - block: collection
     content:
@@ -18,23 +16,15 @@ sections:
         category: AI System
     design:
       view: article-grid
-      fill_image: false
-      columns: 3
+      fill_image: true
+      columns: 2
       show_date: false
       show_read_time: false
       show_read_more: false
-  - block: collection
+  - block: markdown
     content:
       title: World Model
-      filters:
-        folders:
-          - projects
-        category: World Model
+      text: ''
     design:
-      view: article-grid
-      fill_image: false
-      columns: 3
-      show_date: false
-      show_read_time: false
-      show_read_more: false
+      columns: '1'
 ---
