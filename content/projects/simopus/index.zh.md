@@ -2,8 +2,6 @@
 title: SimOpus
 summary: 面向 AMD GPU 的可解释 LLM 推理性能建模与仿真，重点覆盖智能体等工作负载。
 date: 2026-12-15
-authors:
-  - me
 categories:
   - AI System
 tags:
@@ -41,7 +39,3 @@ SimOpus 是面向大语言模型系统的性能建模、预测与仿真平台，
 - 代码：[ROCm/SimOpus](https://github.com/ROCm/SimOpus)
 - AMD 原文：[SimOpus: Modeling Agentic LLM Inference Performance on AMD GPUs](https://www.amd.com/en/developer/resources/technical-articles/2026/simopus-modeling-agentic-llm-inference-performance-on-amd-gpus.html)
 - 博客转发：[个人站点存档](/zh/blog/simopus-modeling-agentic-llm-inference/)
-
-## 作者
-
-Jifang Xing、Yuchen Shen、Yuan Yue、Bill He、Charles Wu、Andy Luo、Theresa Shan

@@ -2,8 +2,6 @@
 title: SimOpus
 summary: Explainable LLM inference performance modeling and simulation on AMD GPUs, with a focus on agentic workloads.
 date: 2026-12-15
-authors:
-  - me
 categories:
   - AI System
 tags:
@@ -40,7 +38,3 @@ SimOpus is a performance modeling, prediction, and simulation platform for large
 - Code: [ROCm/SimOpus](https://github.com/ROCm/SimOpus)
 - AMD article: [SimOpus: Modeling Agentic LLM Inference Performance on AMD GPUs](https://www.amd.com/en/developer/resources/technical-articles/2026/simopus-modeling-agentic-llm-inference-performance-on-amd-gpus.html)
 - Blog forward: [personal archive](/blog/simopus-modeling-agentic-llm-inference/)
-
-## Authors
-
-Jifang Xing, Yuchen Shen, Yuan Yue, Bill He, Charles Wu, Andy Luo, Theresa Shan
